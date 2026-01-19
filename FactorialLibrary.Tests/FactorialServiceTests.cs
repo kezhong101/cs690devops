@@ -14,6 +14,6 @@ public class FactorialServiceTests
     {
         Assert.Throws<InvalidOperationException>(()=>{
             var result = FactorialService.Factorial(-1);
-        });
+        }); 
     }
 }
